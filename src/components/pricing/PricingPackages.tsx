@@ -190,7 +190,7 @@ const CASES = [
       {
         label: 'Supplier Radar',
         Icon: Search,
-        desc: 'Score and shortlist from 50,000+ verified manufacturers matched precisely to your part requirements.',
+        desc: 'Score and shortlist from 72,000+ supplier records matched precisely to your part requirements.',
       },
       {
         label: 'Cost Benchmarker',
