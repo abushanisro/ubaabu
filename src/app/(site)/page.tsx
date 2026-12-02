@@ -4,8 +4,9 @@ import { languageAlternates } from '@/lib/hreflang'
 export const metadata: Metadata = {
   // Nov 2026 audit (findings 03 + 05): brand-led and market-neutral (the site targets
   // India, the US and the UK). "Manufacturing intelligence platform" is owned by
-  // /manufacturing-intelligence so the homepage no longer competes with it.
-  title: { absolute: 'Emithran | Should-Cost, BOM & Supplier Intelligence Software' },
+  // /manufacturing-intelligence so the homepage no longer competes with it. Dec 2026: "should-cost
+  // software" also removed so the homepage does not compete with /should-cost-analysis-software.
+  title: { absolute: 'Emithran | AI Cost Engineering & Supplier Intelligence' },
   // Trimmed to ~153 chars (2026 guidance: 120-158 chars / ~920px to avoid truncation
   // on desktop and mobile SERPs) while keeping the customer names + headline stat.
   description:
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/', languages: languageAlternates('/') },
   openGraph: {
     images: ogImages,
-    title: 'Emithran | Should-Cost, BOM & Supplier Intelligence Software',
+    title: 'Emithran | AI Cost Engineering & Supplier Intelligence',
     description: 'AI-powered should-cost analysis, BOM management and supplier intelligence for aerospace, defence, space and industrial OEMs. 99.4% BOM accuracy.',
     url: '/',
     type: 'website',
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@emithran',
     creator: '@emithran',
-    title: 'Emithran | Should-Cost, BOM & Supplier Intelligence Software',
+    title: 'Emithran | AI Cost Engineering & Supplier Intelligence',
     description: 'AI-powered should-cost, BOM and supplier intelligence for aerospace, defence, space and industrial OEMs.',
   },
 }

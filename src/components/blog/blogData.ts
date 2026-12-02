@@ -378,7 +378,7 @@ const POSTS_RAW: BlogPost[] = [
   },
   {
     slug: 'ai-should-cost-software',
-    title: 'AI Should-Cost Software: How It Works and What to Expect',
+    title: 'How AI Should-Cost Estimation Works and What to Expect',
     excerpt:
       'How AI should-cost software works: CAD input, process models, ML and what accuracy to expect, plus what to check before you buy.',
     category: 'Product',
@@ -700,7 +700,7 @@ const POSTS_RAW: BlogPost[] = [
   },
   {
     slug: 'should-cost-analysis-software-comparison',
-    title: 'Should-Cost Analysis Software: Tools Compared and Buyer\'s Guide',
+    title: 'Best Should-Cost Tools Compared: A Buyer\'s Guide',
     excerpt:
       'A buyer\'s guide to should cost analysis software: how to judge costing method, process data, BOM support and quote validation, with a neutral look at five tools.',
     category: 'Product',

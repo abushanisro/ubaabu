@@ -51,7 +51,6 @@ const compareLinks: FooterLink[] = [
   { title: "Emithran vs Teamcenter", href: "/emithran-vs-teamcenter" },
   { title: "aPriori Alternatives",   href: "/blog/apriori-alternatives" },
   { title: "Costimator Alternatives", href: "/blog/costimator-alternatives" },
-  { title: "Should-Cost Tools Compared", href: "/blog/should-cost-analysis-software-comparison" },
 ];
 
 const solutionLinks: FooterLink[] = [

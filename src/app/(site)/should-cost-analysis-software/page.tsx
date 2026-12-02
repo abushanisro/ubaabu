@@ -8,14 +8,15 @@ import ShouldCostHeroMockup from '@/components/should-cost/ShouldCostHeroMockup'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.emithran.com'
 
 export const metadata: Metadata = {
-  title: 'Should-Cost Analysis & Modeling Software for OEMs',
+  // Exact commercial query first (Dec 2026 ranking diagnosis, cause 06).
+  title: 'Should Cost Analysis Software & Costing Tool',
   description:
-    'Should-cost analysis software and modeling tool for OEMs: build bottom-up part and BOM cost models, check supplier quotes and compare locations on landed cost.',
+    'Should cost analysis software and should costing tool for OEMs: bottom-up part and BOM cost models, supplier quote checks and landed-cost comparison.',
   keywords: [
     'should cost analysis software', 'should cost modeling software', 'should cost software India', 'manufacturing cost analysis tool',
     'should cost modelling platform', 'supplier negotiation software', 'cost engineering software',
     'BOM cost analysis', 'manufacturing intelligence platform',
-    'defence aerospace cost software', 'should cost tool',
+    'defence aerospace cost software', 'should cost tool', 'should costing software', 'should cost software',
   ],
   alternates: {
     canonical: '/should-cost-analysis-software',
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     images: ogImages,
-    title: 'Should-Cost Analysis & Modeling Software — Emithran',
+    title: 'Should Cost Analysis Software & Costing Tool | Emithran',
     description: 'Build bottom-up should-cost models for parts and BOMs, check supplier quotes, and compare manufacturing locations on landed cost.',
     url: '/should-cost-analysis-software',
     type: 'website',
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@emithran',
     creator: '@emithran',
-    title: 'Should-Cost Analysis & Modeling Software — Emithran',
+    title: 'Should Cost Analysis Software & Costing Tool | Emithran',
     description: 'Bottom-up should-cost models for parts and BOMs, with supplier-quote benchmarking and landed-cost comparison.',
   },
 }
@@ -42,6 +43,14 @@ const faqs = [
   {
     q: 'What is should-cost analysis software?',
     a: 'Should-cost analysis software builds a bottom-up estimate of what a part or assembly should cost to manufacture, from explicit cost assumptions rather than a supplier\'s quoted price, so you can compare the two. Emithran does this for individual parts and multi-level BOMs, with BOM management and supplier data on the same platform.',
+  },
+  {
+    q: 'What is should costing software?',
+    a: 'Should costing software (also called should cost software or a should cost tool) calculates what a part ought to cost from its material, manufacturing process, cycle time, labour, overhead and margin, then compares that figure with the price a supplier has quoted. Emithran is should costing software for engineered parts and multi-level BOMs, used by cost engineers and sourcing teams to prepare negotiations and sourcing decisions.',
+  },
+  {
+    q: 'Is there a free should cost tool I can start with?',
+    a: 'Yes. Emithran publishes a free should cost model template in Excel and a should-cost analysis checklist in the Resource Centre. A spreadsheet works for a few parts; dedicated should cost software becomes worthwhile when many parts, locations and suppliers need to be costed consistently and kept up to date.',
   },
   {
     q: 'What is costing software, and where does Emithran fit?',
