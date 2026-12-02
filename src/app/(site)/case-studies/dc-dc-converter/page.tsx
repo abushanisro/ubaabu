@@ -37,7 +37,7 @@ export default function DCDCConverterCaseStudy() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
     <CaseStudyShell
       slug="dc-dc-converter"
-      industry="Aerospace"
+      industry="Electronics"
       date="May 12, 2026"
       readTime="6 min read"
       metric="22% unit cost down"

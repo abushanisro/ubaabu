@@ -529,10 +529,10 @@ const CASE_STUDIES = [
     href: '/case-studies/hgv-chassis',
   },
   {
-    title: 'Aerospace DC-DC Converter: VAVE Analysis Saves 22% per Unit',
+    title: 'E-Mobility DC-DC Converter: VAVE Analysis Saves 22% per Unit',
     date: 'May 12, 2026',
     body: "Full teardown, component-level should costing and 13 VAVE ideas for an electric two-wheeler OEM's DC-DC converter, including a 39% body cost reduction and a 28% PCBA cost reduction.",
-    tag: 'Aerospace',
+    tag: 'Electronics',
     href: '/case-studies/dc-dc-converter',
   },
   {

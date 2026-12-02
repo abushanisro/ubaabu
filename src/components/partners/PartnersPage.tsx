@@ -542,7 +542,7 @@ const CAROUSEL_ITEMS: CarouselItem[] = [
   },
   {
     slug: 'dc-dc-converter',
-    title: 'Aerospace DC-DC Converter: VAVE Analysis Saves 22% per Unit',
+    title: 'E-Mobility DC-DC Converter: VAVE Analysis Saves 22% per Unit',
     description: "Full teardown, component-level should costing and 13 VAVE ideas for an electric two-wheeler OEM's DC-DC converter, including a 39% body cost reduction and a 28% PCBA cost reduction.",
     challenge: "An electric two-wheeler OEM needed a teardown and component-level should-cost of its DC-DC converter to compress procurement cost.",
     solution: "Emithran performed a full teardown and component-level should costing, and generated 13 VAVE ideas.",

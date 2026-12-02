@@ -81,8 +81,8 @@ export const DE_HUB: GermanHubContent = {
         href: '/case-studies/exhaust-system',
       },
       {
-        title: 'Luftfahrt-DC-DC-Wandler: 22 % geringere Stückkosten durch VAVE',
-        body: 'Wertanalyse an einer Leistungselektronik-Baugruppe für die Luftfahrt. Fallstudie (englisch).',
+        title: 'DC-DC-Wandler für die E-Mobilität: 22 % geringere Stückkosten durch VAVE',
+        body: 'Wertanalyse an einer Leistungselektronik-Baugruppe eines Elektro-Zweirad-Herstellers. Fallstudie (englisch).',
         href: '/case-studies/dc-dc-converter',
       },
     ],
@@ -547,7 +547,7 @@ export const DE_EXPANSIONS: Record<string, GermanPageExpansion> = {
       heading: 'Belege aus Fallstudien',
       items: [
         {
-          title: 'Luftfahrt-DC-DC-Wandler: 22 % geringere Stückkosten durch VAVE',
+          title: 'DC-DC-Wandler für die E-Mobilität: 22 % geringere Stückkosten durch VAVE',
           body: 'Wertanalyse in Verbindung mit Should-Cost. Die Studie zeigt, wie Designalternativen über ihre Kostenwirkung bewertet werden, bevor die Konstruktion sie umsetzt. Fallstudie (englisch).',
           href: '/case-studies/dc-dc-converter',
         },
@@ -668,8 +668,8 @@ export const DE_EXPANSIONS: Record<string, GermanPageExpansion> = {
       heading: 'Belege aus Fallstudien',
       items: [
         {
-          title: 'Luftfahrt-DC-DC-Wandler: 22 % geringere Stückkosten durch VAVE',
-          body: 'Wertanalyse an einer Leistungselektronik-Baugruppe für die Luftfahrt. Die Studie zeigt, dass auch bei qualifizierten Luftfahrtbaugruppen Kostenpotenzial in Design und Bauteilauswahl liegt. Fallstudie (englisch).',
+          title: 'DC-DC-Wandler für die E-Mobilität: 22 % geringere Stückkosten durch VAVE',
+          body: 'Wertanalyse an einer Leistungselektronik-Baugruppe eines Elektro-Zweirad-Herstellers. Dieselbe Methode – Teardown, Should-Cost je Bauteil und VAVE – lässt sich direkt auf Leistungselektronik in Luftfahrtprogrammen übertragen. Fallstudie (englisch).',
           href: '/case-studies/dc-dc-converter',
         },
         {

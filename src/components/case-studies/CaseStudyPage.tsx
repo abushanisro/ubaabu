@@ -166,7 +166,7 @@ const CASE_ILLUSTRATIONS: Record<string, React.ReactNode> = {
     <img width={1280} height={720} src="/assets/casestudy/truck.png" alt="HGV chassis ladder frame" className="w-full h-full object-cover" />
   ),
   'dc-dc-converter': (
-    <img width={1344} height={768} src="/assets/casestudy/case3.png" alt="Aerospace DC-DC converter" className="w-full h-full object-cover" />
+    <img width={1344} height={768} src="/assets/casestudy/case3.png" alt="E-mobility DC-DC converter teardown" className="w-full h-full object-cover" />
   ),
 }
 

@@ -61,10 +61,10 @@ export const CASE_STUDIES: CaseStudy[] = [
   },
   {
     slug: 'dc-dc-converter',
-    title: 'Aerospace DC-DC Converter: VAVE Analysis Saves 22% per Unit',
+    title: 'E-Mobility DC-DC Converter: VAVE Analysis Saves 22% per Unit',
     excerpt:
       "Full teardown, component-level should costing and 13 VAVE ideas for an electric two-wheeler OEM's DC-DC converter, including a 39% body cost reduction and a 28% PCBA cost reduction.",
-    industry: 'Aerospace',
+    industry: 'Electronics',
     location: 'Tokyo, Japan',
     coordinates: [139.69, 35.68],
     author: { name: 'Abushan', role: 'Co-founder & CTO', avatar: '/assets/infographics/logo/abushan.png' },

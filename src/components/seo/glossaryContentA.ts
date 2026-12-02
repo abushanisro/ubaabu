@@ -719,7 +719,7 @@ export const GLOSSARY_CONTENT_A: Record<string, GlossaryEntryContent> = {
       },
       {
         href: '/case-studies/dc-dc-converter',
-        label: 'Aerospace DC-DC converter VAVE case study',
+        label: 'E-mobility DC-DC converter VAVE case study',
         context: 'A VAVE analysis that saved 22% per unit.',
       },
       {
